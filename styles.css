@@ -6,17 +6,23 @@
   grid-gap: 1rem;
 }
 
-.about-me {
-  display: grid;
-  grid-template-columns: 3fr 5fr
+img {
+  max-width: 100%;
 }
 
-.about-me-image img {
-  max-width: 100%;
+.about-me {
+  display: grid;
+  grid-template-columns: 3fr 5fr;
 }
 
 .about-me-text {
   padding-left: 1rem;
+}
+
+.books-links {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-gap: 10px;
 }
 
 @media (max-width: 1000px) {
