@@ -25,8 +25,35 @@ img {
   grid-gap: 10px;
 }
 
-@media (max-width: 1000px) {
+.books-links img {
+  box-shadow: rgba(0, 0, 0, 0.33) 0px 1px 3px 0px;
+  -o-transition: all .3s;
+  -ms-transition: all .3s;
+  -moz-transition: all .3s;
+  -webkit-transition: all .3s;
+  transition: all .3s;
+}
+
+.books-links img:hover, .books-links img:focus {
+  opacity: 0.3;
+}
+
+@media (max-width: 800px) {
   .about-me {
+    grid-template-columns: auto;
+  }
+  
+  .about-me-text {
+    padding-left: 0;
+  }
+  
+  .books-links {
+    grid-template-columns: auto auto;
+  }
+}
+
+@media (max-width: 500px) {
+  .books-links {
     grid-template-columns: auto;
   }
 }
