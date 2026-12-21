@@ -1,9 +1,27 @@
-body {
+.main {
   max-width: 1000px;
   margin: auto;
+  padding: 1rem;
+  display: grid;
+  grid-gap: 1rem;
 }
 
 .about-me {
-  display: flex;
-  flex-direction: row;
+  display: grid;
+  grid-template-columns: 3fr 5fr
 }
+
+.about-me-image img {
+  max-width: 100%;
+}
+
+.about-me-text {
+  padding-left: 1rem;
+}
+
+@media (max-width: 1000px) {
+  .about-me {
+    grid-template-columns: auto;
+  }
+}
+
