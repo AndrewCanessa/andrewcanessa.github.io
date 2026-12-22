@@ -1,3 +1,7 @@
+body {
+  background-color: lightblue;
+}
+
 .main {
   max-width: 1000px;
   margin: auto;
