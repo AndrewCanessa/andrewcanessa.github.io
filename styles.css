@@ -19,6 +19,10 @@ img {
   grid-template-columns: 3fr 5fr;
 }
 
+.about-me-image {
+  text-align: center;
+}
+
 .about-me-text {
   padding-left: 1rem;
 }
