@@ -1,11 +1,14 @@
 body {
     background-color: mintcream;
     font-family: Baskerville, "Libre Baskerville", Georgia, serif;
+    font-size: 18px;
+    line-height: 1.5;
 }
 
 h1 {
-  font-size: 3em;
-  font-family: papyrus;
+    font-size: 48px;
+    font-family: papyrus;
+    line-height: normal;
 }
 
 .main {
