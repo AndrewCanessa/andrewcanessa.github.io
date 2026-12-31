@@ -28,7 +28,7 @@ img {
   grid-template-columns: 3fr 5fr;
 }
 .about-me-image img {
-    border-radius: 6px;
+    border-radius: 12px;
 }
 .about-me-image {
   text-align: center;
